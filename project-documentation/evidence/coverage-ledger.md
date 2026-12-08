@@ -27,12 +27,12 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `backend/src/app.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
 | safestep | 08afb0a | `backend/src/config/constants.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
 | safestep | 08afb0a | `backend/src/config/env.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
-| safestep | 08afb0a | `backend/src/controllers/adminController.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/src/controllers/adminController.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-039 | |
 | safestep | 08afb0a | `backend/src/controllers/authController.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
 | safestep | 08afb0a | `backend/src/controllers/index.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `backend/src/db/createAdmin.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `backend/src/db/index.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `backend/src/db/migrate.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/src/db/createAdmin.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-039 | |
+| safestep | 08afb0a | `backend/src/db/index.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-039 | |
+| safestep | 08afb0a | `backend/src/db/migrate.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-039 | |
 | safestep | 08afb0a | `backend/src/db/migrations/001_init.sql` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/src/db/migrations/002_phase1_admin_and_telemetry.sql` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/src/db/migrations/003_phase2_geofence_and_notifications.sql` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
@@ -54,16 +54,16 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `backend/src/realtime/socket.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
 | safestep | 08afb0a | `backend/src/repositories/adminRepository.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/src/repositories/alertRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
-| safestep | 08afb0a | `backend/src/repositories/deviceRepository.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/src/repositories/deviceRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-039 | |
 | safestep | 08afb0a | `backend/src/repositories/fallEventRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
 | safestep | 08afb0a | `backend/src/repositories/guardianshipRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
 | safestep | 08afb0a | `backend/src/repositories/locationRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
 | safestep | 08afb0a | `backend/src/repositories/logRepository.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/src/repositories/mappers.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `backend/src/repositories/otpRepository.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `backend/src/repositories/outboxRepository.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/src/repositories/otpRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-039 | |
+| safestep | 08afb0a | `backend/src/repositories/outboxRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-039 | |
 | safestep | 08afb0a | `backend/src/repositories/safeZoneRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
-| safestep | 08afb0a | `backend/src/repositories/userRepository.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/src/repositories/userRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-039 | |
 | safestep | 08afb0a | `backend/src/routes/index.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
 | safestep | 08afb0a | `backend/src/server.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
 | safestep | 08afb0a | `backend/src/services/adminService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
@@ -329,4 +329,4 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `web/vendor/leaflet/leaflet.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
 | safestep | 08afb0a | `web/vendor/socket.io.min.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
 
-جمع وضعیت: {'partial': 191, 'reviewed': 118, 'excluded-with-reason': 13}.
+جمع وضعیت: {'partial': 183, 'reviewed': 126, 'excluded-with-reason': 13}.
