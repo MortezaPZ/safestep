@@ -34,5 +34,6 @@
 30. خواندن stylesheet وب، تایپوگرافی و ترجمه تولیدشده. ledger به ۲۳۱ reviewed و ۷۸ partial رسید.
 31. خواندن شناسه iOS، صفحه شروع و تست خالی Runner. ledger به ۲۴۲ reviewed و ۶۷ partial رسید.
 32. خواندن READMEها و طرح Xcode. `train:fall` بدون CSV برای هر کلاس ۲۰۰۰ نمونه می‌سازد. ledger به ۲۷۱ reviewed و ۳۸ partial رسید.
+33. شناسایی آیکون، لوگو و فونت و خواندن `pubspec.lock`. LaunchImage یک PNG یک‌دریک است. ledger به ۳۰۹ reviewed، ۰ partial و ۱۳ excluded رسید. vendor همچنان excluded است.
 
 PDF با فونت Vazir، اگر در همین پوشه باشد، بعد از این متن ساخته شده است.

@@ -134,11 +134,11 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `mobile/android/app/src/main/kotlin/com/example/safestep/MainActivity.kt` | خوانده‌شده برای ادعای رفتاری | reviewed | E-050 | |
 | safestep | 08afb0a | `mobile/android/app/src/main/res/drawable-v21/launch_background.xml` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
 | safestep | 08afb0a | `mobile/android/app/src/main/res/drawable/launch_background.xml` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
-| safestep | 08afb0a | `mobile/android/app/src/main/res/mipmap-hdpi/ic_launcher.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/android/app/src/main/res/mipmap-mdpi/ic_launcher.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
+| safestep | 08afb0a | `mobile/android/app/src/main/res/mipmap-hdpi/ic_launcher.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/android/app/src/main/res/mipmap-mdpi/ic_launcher.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
 | safestep | 08afb0a | `mobile/android/app/src/main/res/values-night/styles.xml` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
 | safestep | 08afb0a | `mobile/android/app/src/main/res/values/styles.xml` | خوانده‌شده برای ادعای رفتاری | reviewed | E-057 | |
 | safestep | 08afb0a | `mobile/android/app/src/profile/AndroidManifest.xml` | خوانده‌شده برای ادعای رفتاری | reviewed | E-057 | |
@@ -146,45 +146,45 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `mobile/android/gradle.properties` | خوانده‌شده برای ادعای رفتاری | reviewed | E-057 | |
 | safestep | 08afb0a | `mobile/android/gradle/wrapper/gradle-wrapper.properties` | خوانده‌شده برای ادعای رفتاری | reviewed | E-057 | |
 | safestep | 08afb0a | `mobile/android/settings.gradle.kts` | خوانده‌شده برای ادعای رفتاری | reviewed | E-057 | |
-| safestep | 08afb0a | `mobile/assets/fonts/Vazirmatn-Bold.ttf` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/assets/fonts/Vazirmatn-Medium.ttf` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/assets/fonts/Vazirmatn-Regular.ttf` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/assets/fonts/Vazirmatn-SemiBold.ttf` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
+| safestep | 08afb0a | `mobile/assets/fonts/Vazirmatn-Bold.ttf` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/assets/fonts/Vazirmatn-Medium.ttf` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/assets/fonts/Vazirmatn-Regular.ttf` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/assets/fonts/Vazirmatn-SemiBold.ttf` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
 | safestep | 08afb0a | `mobile/assets/images/.gitkeep` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
-| safestep | 08afb0a | `mobile/assets/images/logo-hamghadam.jpg` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
+| safestep | 08afb0a | `mobile/assets/images/logo-hamghadam.jpg` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
 | safestep | 08afb0a | `mobile/ios/.gitignore` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
 | safestep | 08afb0a | `mobile/ios/Flutter/AppFrameworkInfo.plist` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
 | safestep | 08afb0a | `mobile/ios/Flutter/Debug.xcconfig` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
 | safestep | 08afb0a | `mobile/ios/Flutter/Release.xcconfig` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
 | safestep | 08afb0a | `mobile/ios/Runner.xcodeproj/project.pbxproj` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
-| safestep | 08afb0a | `mobile/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
+| safestep | 08afb0a | `mobile/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata` | خوانده‌شده برای ادعای رفتاری | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist` | خوانده‌شده برای ادعای رفتاری | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings` | خوانده‌شده برای ادعای رفتاری | reviewed | E-061 | |
 | safestep | 08afb0a | `mobile/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
-| safestep | 08afb0a | `mobile/ios/Runner.xcworkspace/contents.xcworkspacedata` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
+| safestep | 08afb0a | `mobile/ios/Runner.xcworkspace/contents.xcworkspacedata` | خوانده‌شده برای ادعای رفتاری | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist` | خوانده‌شده برای ادعای رفتاری | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings` | خوانده‌شده برای ادعای رفتاری | reviewed | E-061 | |
 | safestep | 08afb0a | `mobile/ios/Runner/AppDelegate.swift` | خوانده‌شده برای ادعای رفتاری | reviewed | E-050 | |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json` | خوانده‌شده برای ادعای رفتاری | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json` | خوانده‌شده برای ادعای رفتاری | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
 | safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
 | safestep | 08afb0a | `mobile/ios/Runner/Base.lproj/LaunchScreen.storyboard` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
 | safestep | 08afb0a | `mobile/ios/Runner/Base.lproj/Main.storyboard` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
@@ -287,11 +287,11 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `mobile/lib/l10n/app_localizations_en.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-058 | |
 | safestep | 08afb0a | `mobile/lib/l10n/app_localizations_fa.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-058 | |
 | safestep | 08afb0a | `mobile/lib/main.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
-| safestep | 08afb0a | `mobile/pubspec.lock` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `mobile/pubspec.lock` | خوانده‌شده برای ادعای رفتاری | reviewed | E-061 | |
 | safestep | 08afb0a | `mobile/pubspec.yaml` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
 | safestep | 08afb0a | `mobile/test/widget_test.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-048 | |
 | safestep | 08afb0a | `web/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
-| safestep | 08afb0a | `web/assets/logo-hamghadam.jpg` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `web/assets/logo-hamghadam.jpg` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
 | safestep | 08afb0a | `web/css/app.css` | خوانده‌شده برای ادعای رفتاری | reviewed | E-058 | |
 | safestep | 08afb0a | `web/css/tokens.css` | خوانده‌شده برای ادعای رفتاری | reviewed | E-057 | |
 | safestep | 08afb0a | `web/index.html` | خوانده‌شده برای ادعای رفتاری | reviewed | E-046 | |
@@ -329,4 +329,4 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `web/vendor/leaflet/leaflet.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
 | safestep | 08afb0a | `web/vendor/socket.io.min.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
 
-جمع وضعیت: {'reviewed': 271, 'excluded-with-reason': 13, 'partial': 38}.
+جمع وضعیت: {'reviewed': 309, 'excluded-with-reason': 13}.
