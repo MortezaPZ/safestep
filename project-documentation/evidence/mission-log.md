@@ -20,5 +20,6 @@
 16. خواندن `train.js`، تبدیل SisFall و `loadtest.js` بدون اجرای آن‌ها. مدل دیسک برچسب `sisfall-real` دارد و اسکریپت فعلی این رشته را نمی‌نویسد. ledger به ۱۵۱ reviewed و ۱۵۸ partial رسید.
 17. خواندن نوار پایین، دعوت، بازخرید و مدل کاربر اپ. تب نقشه مدیر مختصات ندارد. ledger به ۱۵۶ reviewed و ۱۵۳ partial رسید.
 18. خواندن قالب تاریخ وب و شمسی اپ و کلیدهای `safestep.lang` و `safestep.theme`. ledger به ۱۶۲ reviewed و ۱۴۷ partial رسید.
+19. مقابله `docs/phase3` و `package.json` با درخت فایل. `train_real.js` و `train_sisfall.js` در این SHA نیستند. ledger به ۱۶۹ reviewed و ۱۴۰ partial رسید.
 
 PDF با فونت Vazir، اگر در همین پوشه باشد، بعد از این متن ساخته شده است.
