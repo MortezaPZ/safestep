@@ -67,7 +67,9 @@ npm start
 
 شناسه اپ اندروید هنوز `com.example.safestep` است و ساخت release با کلید debug امضا می‌شود. کامنت همان فایل Gradle می‌گوید این برای `flutter run --release` است و امضای انتشار جدا لازم است.
 
-`backend/Dockerfile` از `node:22-alpine` است، `npm ci --omit=dev` را امتحان می‌کند، فقط `src` را کپی می‌کند، `PORT=4000` می‌گذارد و `EXPOSE 4000` دارد. کاربر `node` و `tini` استفاده می‌شود. وب و مهاجرت داده و `.env` داخل تصویر نیستند. برای دیدن کنسول باید `WEB_ROOT` به پوشه‌ای برسد که در تصویر وجود دارد، یا وب جدا سرو شود. این Dockerfile آن کپی را انجام نمی‌دهد.
+`backend/Dockerfile` از `node:22-alpine` است، `npm ci --omit=dev` را امتحان می‌کند، فقط `src` را کپی می‌کند، `PORT=4000` می‌گذارد و `EXPOSE 4000` دارد. کاربر `node` و `tini` استفاده می‌شود. وب و مهاجرت داده و `.env` داخل تصویر نیستند. برای دیدن کنسول باید `WEB_ROOT` به پوشه‌ای برسد که در تصویر وجود دارد، یا وب جدا سرو شود. این Dockerfile آن کپی را انجام نمی‌دهد. `.dockerignore` پوشه‌های `tests` و `.pglite` و فایل `.env` و هر `*.md` را هم کنار می‌گذارد. `classifier.js` در بالای فایل `scripts/falls/generate_synthetic.js` را import می‌کند و Dockerfile آن پوشه را کپی نمی‌کند. این تصویر در این بررسی ساخته نشد؛ با همین Dockerfile ماژول دسته‌بند داخل تصویر به آن فایل نمی‌رسد. مدل `model.json` کنار خودِ `classifier.js` است و چون زیر `src` است کپی می‌شود. `vectors.json` زیر `data/falls` است و کپی نمی‌شود.
+
+Gradle اندروید نسخه `9.3.1` است، افزونه Android `9.1.0` و Kotlin `2.4.0`. مخزن اول Aliyun است و بعد از آن Google و Maven Central. حافظه Gradle دو گیگابایت است و daemon خاموش است. مانیفست debug و profile فقط مجوز `INTERNET` را اضافه می‌کنند. `SceneDelegate` خالی و زیرکلاس `FlutterSceneDelegate` است.
 
 ## PostgreSQL
 
