@@ -65,6 +65,8 @@ npm start
 
 ## Docker
 
+شناسه اپ اندروید هنوز `com.example.safestep` است و ساخت release با کلید debug امضا می‌شود. کامنت همان فایل Gradle می‌گوید این برای `flutter run --release` است و امضای انتشار جدا لازم است.
+
 `backend/Dockerfile` از `node:22-alpine` است، `npm ci --omit=dev` را امتحان می‌کند، فقط `src` را کپی می‌کند، `PORT=4000` می‌گذارد و `EXPOSE 4000` دارد. کاربر `node` و `tini` استفاده می‌شود. وب و مهاجرت داده و `.env` داخل تصویر نیستند. برای دیدن کنسول باید `WEB_ROOT` به پوشه‌ای برسد که در تصویر وجود دارد، یا وب جدا سرو شود. این Dockerfile آن کپی را انجام نمی‌دهد.
 
 ## PostgreSQL
