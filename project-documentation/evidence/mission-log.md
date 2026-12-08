@@ -2,9 +2,8 @@
 
 تحلیل gemopt در این بسته استفاده نشده است.
 
-1. `git clone` و `git fetch origin main`.
-2. مقایسه ریشه شاخه‌ها. نسخه هدف روی آخرین commit شاخه پیش‌فرض ثابت شد، نه روی شاخه جدیدترِ بی‌ارتباط.
-3. خواندن `app.js`، `env.js`، `constants.js`، `routes/index.js`، `auth.js`، موتور geofence، classifier، متادیتای مدل، Dockerfile، تب‌های وب، روتر Flutter و اندپوینت‌های اپ.
+1. نسخه هدف روی آخرین commit شاخه پیش‌فرض ثابت شد، نه روی شاخه جدیدترِ بی‌ارتباط.
+2. خواندن `app.js`، `env.js`، `constants.js`، `routes/index.js`، `auth.js`، موتور geofence، classifier، متادیتای مدل، Dockerfile، تب‌های وب، روتر Flutter و اندپوینت‌های اپ.
 4. `npm ci` و `npm test` در `backend` با Node v22.23.5. نتیجه در فصل ۱۲.
 5. نوشتن فصل‌های ۰ تا ۱۳، نمودارها، ledger و ماتریس.
 6. سورس اجرایی edit نشد.
