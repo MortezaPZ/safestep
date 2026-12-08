@@ -19,5 +19,6 @@
 15. علت شش شکست تست باز شد: UUID دستگاه variant نامعتبر است و بردار synthetic را مدل سقوط حساب نمی‌کند. ledger به ۱۴۷ reviewed و ۱۶۲ partial رسید.
 16. خواندن `train.js`، تبدیل SisFall و `loadtest.js` بدون اجرای آن‌ها. مدل دیسک برچسب `sisfall-real` دارد و اسکریپت فعلی این رشته را نمی‌نویسد. ledger به ۱۵۱ reviewed و ۱۵۸ partial رسید.
 17. خواندن نوار پایین، دعوت، بازخرید و مدل کاربر اپ. تب نقشه مدیر مختصات ندارد. ledger به ۱۵۶ reviewed و ۱۵۳ partial رسید.
+18. خواندن قالب تاریخ وب و شمسی اپ و کلیدهای `safestep.lang` و `safestep.theme`. ledger به ۱۶۲ reviewed و ۱۴۷ partial رسید.
 
 PDF با فونت Vazir، اگر در همین پوشه باشد، بعد از این متن ساخته شده است.
