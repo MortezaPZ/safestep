@@ -94,7 +94,7 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `backend/src/utils/jwt.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
 | safestep | 08afb0a | `backend/src/utils/logger.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-042 | |
 | safestep | 08afb0a | `backend/src/utils/phone.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
-| safestep | 08afb0a | `backend/tests/admin.integration.test.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/tests/admin.integration.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-056 | |
 | safestep | 08afb0a | `backend/tests/fall.classifier.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-055 | |
 | safestep | 08afb0a | `backend/tests/fall.features.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-054 | |
 | safestep | 08afb0a | `backend/tests/fall.integration.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-055 | |
@@ -329,4 +329,4 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `web/vendor/leaflet/leaflet.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
 | safestep | 08afb0a | `web/vendor/socket.io.min.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
 
-جمع وضعیت: {'partial': 100, 'reviewed': 209, 'excluded-with-reason': 13}.
+جمع وضعیت: {'partial': 99, 'reviewed': 210, 'excluded-with-reason': 13}.
