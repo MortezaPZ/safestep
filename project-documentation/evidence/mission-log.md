@@ -27,5 +27,6 @@
 23. خواندن زمان‌بندی محدوده، تست ماندگاری و `detectGpsLost(null)`. شناسه اندروید `com.example.safestep` است. ledger به ۱۹۰ reviewed و ۱۱۹ partial رسید.
 24. خواندن تست یکپارچه SOS، قفل مدارک و OTP. ledger به ۱۹۵ reviewed و ۱۱۴ partial رسید.
 25. خواندن تست صف FCM و محدوده چندضلعی. ledger به ۱۹۷ reviewed و ۱۱۲ partial رسید.
+26. خواندن تست کاشی، دود وب، هندسه و ویژگی سقوط. ledger به ۲۰۲ reviewed و ۱۰۷ partial رسید.
 
 PDF با فونت Vazir، اگر در همین پوشه باشد، بعد از این متن ساخته شده است.
