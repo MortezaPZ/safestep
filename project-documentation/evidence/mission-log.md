@@ -22,5 +22,6 @@
 18. خواندن قالب تاریخ وب و شمسی اپ و کلیدهای `safestep.lang` و `safestep.theme`. ledger به ۱۶۲ reviewed و ۱۴۷ partial رسید.
 19. مقابله `docs/phase3` و `package.json` با درخت فایل. `train_real.js` و `train_sisfall.js` در این SHA نیستند. ledger به ۱۶۹ reviewed و ۱۴۰ partial رسید.
 20. خواندن `loadtest-postgres.js` و تست دارت بدون اجرا. جدول ۲۴ سپتامبر ۲۰۲۶ تکرار نشد. ledger به ۱۷۳ reviewed و ۱۳۶ partial رسید.
+21. خواندن `export-charts.js` و CSVهای ارزیابی بدون اجرای دوباره. `dataset.csv` در درخت نیست. ردیف ۰٫۸۰ همان عدد نثر را دارد. ledger به ۱۸۱ reviewed و ۱۲۸ partial رسید.
 
 PDF با فونت Vazir، اگر در همین پوشه باشد، بعد از این متن ساخته شده است.
