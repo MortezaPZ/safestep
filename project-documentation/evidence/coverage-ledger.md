@@ -95,9 +95,9 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `backend/src/utils/logger.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-042 | |
 | safestep | 08afb0a | `backend/src/utils/phone.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
 | safestep | 08afb0a | `backend/tests/admin.integration.test.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `backend/tests/fall.classifier.test.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/tests/fall.classifier.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-055 | |
 | safestep | 08afb0a | `backend/tests/fall.features.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-054 | |
-| safestep | 08afb0a | `backend/tests/fall.integration.test.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/tests/fall.integration.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-055 | |
 | safestep | 08afb0a | `backend/tests/geo.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-054 | |
 | safestep | 08afb0a | `backend/tests/geofence.exit.dwell.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-051 | |
 | safestep | 08afb0a | `backend/tests/geofence.polygon.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-054 | |
@@ -216,12 +216,12 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `mobile/lib/core/utils/app_exception.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-046 | |
 | safestep | 08afb0a | `mobile/lib/core/utils/fa.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-042 | |
 | safestep | 08afb0a | `mobile/lib/core/utils/jalali_format.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-046 | |
-| safestep | 08afb0a | `mobile/lib/core/widgets/animated_entrance.dart` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `mobile/lib/core/widgets/animated_entrance.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-055 | |
 | safestep | 08afb0a | `mobile/lib/core/widgets/app_button.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-049 | |
-| safestep | 08afb0a | `mobile/lib/core/widgets/app_card.dart` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `mobile/lib/core/widgets/app_scaffold.dart` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `mobile/lib/core/widgets/app_snackbar.dart` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `mobile/lib/core/widgets/app_text_field.dart` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `mobile/lib/core/widgets/app_card.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-055 | |
+| safestep | 08afb0a | `mobile/lib/core/widgets/app_scaffold.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-055 | |
+| safestep | 08afb0a | `mobile/lib/core/widgets/app_snackbar.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-055 | |
+| safestep | 08afb0a | `mobile/lib/core/widgets/app_text_field.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-055 | |
 | safestep | 08afb0a | `mobile/lib/core/widgets/main_nav.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-045 | |
 | safestep | 08afb0a | `mobile/lib/core/widgets/osm_tile_layer.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-042 | |
 | safestep | 08afb0a | `mobile/lib/core/widgets/state_views.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-050 | |
@@ -329,4 +329,4 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `web/vendor/leaflet/leaflet.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
 | safestep | 08afb0a | `web/vendor/socket.io.min.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
 
-جمع وضعیت: {'partial': 107, 'reviewed': 202, 'excluded-with-reason': 13}.
+جمع وضعیت: {'partial': 100, 'reviewed': 209, 'excluded-with-reason': 13}.
