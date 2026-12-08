@@ -1,0 +1,92 @@
+# API و یکپارچه‌سازی
+
+قرارداد HTTP این نسخه پیشوند `/api/v1` دارد. بدنه JSON است. سقف بدنه `8mb` است. مسیرهای زیر از `backend/src/routes/index.js` همین SHA استخراج شده‌اند. OpenAPI در `backend/src/docs/openapi.yaml` سرو می‌شود و اگر با این فهرست فرق داشت، ثبت route ملاک اجراست. این بررسی تفاوت خط‌به‌خط OpenAPI را تمام نکرده است؛ وضعیت آن بخش `PARTIAL` است.
+
+احراز هویت، مگر جایی که «عمومی» نوشته شده: `Authorization: Bearer`.
+
+## عمومی و نشست
+
+| روش | مسیر | نکته |
+| --- | --- | --- |
+| POST | `/auth/register` | نقش `primary` یا `guardian`، rate limit ورود |
+| POST | `/auth/login` | |
+| POST | `/auth/refresh` | |
+| POST | `/auth/logout` | |
+| POST | `/auth/logout-all` | auth |
+| GET | `/auth/me` | auth |
+| POST | `/auth/otp/request` | purpose سه‌تایی |
+| POST | `/auth/otp/verify` | کد ۴ تا ۸ نویسه |
+| GET | `/config/public` | بدون auth |
+
+## سرپرستی و موقعیت
+
+| روش | مسیر | گیت اضافه |
+| --- | --- | --- |
+| POST, GET | `/guardianships/invites` | auth؛ POST نرخ دعوت |
+| DELETE | `/guardianships/invites/:id` | auth |
+| POST | `/guardianships/redeem` | auth و نرخ دعوت |
+| GET | `/guardianships` | auth |
+| PATCH | `/guardianships/:id` | فقط permissions |
+| DELETE | `/guardianships/:id` | auth |
+| POST | `/locations/ping` | auth، verified، rate عمومی |
+| POST | `/locations/batch` | همان، حداکثر ۲۰۰ نقطه |
+| GET | `/locations/status` و `/watching` و `/current` | auth |
+| GET | `/locations/history` و `/history/days` | auth |
+| DELETE | `/locations/history` | auth |
+| PUT | `/locations/sharing` | `{ enabled: boolean }` |
+
+## محدوده، هشدار، SOS، تنظیمات، دستگاه
+
+| روش | مسیر | گیت اضافه |
+| --- | --- | --- |
+| GET, POST | `/safe-zones` | POST نیاز به verified |
+| POST | `/safe-zones/preview` | auth |
+| PATCH, DELETE | `/safe-zones/:id` | auth |
+| GET | `/alerts` | فیلتر نوع باید عضو `ALL_ALERT_TYPES` باشد |
+| POST | `/alerts/:id/read` و `/alerts/read-all` و `/alerts/:id/resolve` | auth |
+| POST | `/sos` | verified و sosLimiter |
+| GET | `/sos/contacts` و `/sos/config` و `/sos/active` | auth |
+| GET, PATCH | `/settings` | auth |
+| GET | `/config/client` | auth |
+| POST, GET | `/devices` | auth |
+| DELETE | `/devices/:id` | auth |
+
+## شبیه‌ساز، ارزیابی، سقوط
+
+| روش | مسیر | گیت |
+| --- | --- | --- |
+| GET | `/simulator/routes` و `/simulator/status` | auth |
+| POST | `/simulator/start` | verified |
+| POST | `/simulator/stop` و `/simulator/fall` | auth |
+| POST, GET | `/evaluation/reference` | auth |
+| GET, POST | `/evaluation/sus` | POST دقیقاً ۱۰ عدد |
+| GET | `/evaluation/summary` | admin |
+| POST | `/falls/detect` | verified و fallLimiter و ۱۴ ویژگی |
+| POST | `/falls/report-missed` | auth |
+| POST | `/falls/:id/feedback` | بازخورد سه‌حالتی |
+| GET | `/falls` | auth |
+
+## مدارک، پشتیبانی، admin
+
+همه مسیرهای `/admin/*` هم `requireAuth` دارند و هم `requireAdmin`.
+
+`GET/POST /documents` و `GET /documents/mine` برای کاربر واردشده است. تأیید و رد مدرک admin است. `GET/POST /support/messages` برای کاربر است. inbox و reply برای admin است.
+
+فهرست admin: overview، families، alerts، falls، documents، users و عملیات suspend، activate، delete، role، devices و revoke، logs/requests، logs/audit، logs/purge، metrics، notifications/outbox و retry.
+
+## خارج از `/api/v1`
+
+| روش | مسیر | نقش |
+| --- | --- | --- |
+| GET | `/health` | سلامت پایگاه، اعلان، SMS، telemetry، تعداد کاربر Socket |
+| GET | `/tiles/:z/:x/:y.png` | پروکسی کاشی، کش یک روز |
+| GET | `/api/docs` | Swagger، قبل از helmet سوار شده |
+| GET | هر مسیر بدون پسوند به‌جز `api` | `index.html` وب |
+
+## Socket.IO
+
+رویدادهای نام‌گذاری‌شده در `WS_EVENTS`: `location:update`، `alert:new`، `alert:read`، `sharing:changed`، `zone:state`، `presence`، `simulator:status`، `device:state`، `fall:detected`، `fall:resolved`. اتصال در `backend/src/realtime/socket.js` است و کلاینت در `subscribe` اتاق می‌گیرد. این بررسی هر payload را فیلد‌به‌فیلد با سه کلاینت تطبیق نداده است. وضعیت جزئیات payload: `PARTIAL`.
+
+## کلاینت موبایل
+
+رشته‌ها در `mobile/lib/core/network/api_endpoints.dart` نسبی‌اند و پیشوند در `AppConfig.apiUrl` است. این فایل مسیرهای نشست، سرپرستی، موقعیت، هشدار، SOS، محدوده، سقوط، تنظیمات و دستگاه را دارد. مسیرهای admin، مدارک، پشتیبانی، ارزیابی و `/sos/config` در همین فایل نیستند، هرچند سرور برخی از آن‌ها را دارد. مسیر `/locations/tracking` در routeهای این SHA نیست.

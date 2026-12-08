@@ -1,0 +1,27 @@
+# ماتریس شواهد
+
+SHA همه ردیف‌ها: `08afb0ac9a2291838fbeae3365a4dae788894b17` روی `main`.
+
+| ID | ادعا | فایل | وضعیت |
+| --- | --- | --- | --- |
+| E-001 | HEAD بعد از fetch برابر همین SHA است | git | SOURCE_CONFIRMED |
+| E-002 | API زیر `/api/v1` و health و کاشی و SPA در `createApp` | `backend/src/app.js` | SOURCE_CONFIRMED |
+| E-003 | فهرست مسیرها از `router.*` در routes | `backend/src/routes/index.js` | SOURCE_CONFIRMED |
+| E-004 | نقش‌ها و مجوزها و انواع هشدار و رویداد سوکت | `backend/src/config/constants.js` | SOURCE_CONFIRMED |
+| E-005 | سقوط هم critical است در حالی که کامنت فقط SOS را می‌گوید | همان، `ALERT_SEVERITY` | SOURCE_CONFIRMED |
+| E-006 | پیش‌فرض پورت ۴۰۸۰، درایور پایگاه، راز dev-only، DEMO_MODE پیش‌فرض true | `backend/src/config/env.js` | SOURCE_CONFIRMED |
+| E-007 | production فقط سه راز با پیشوند dev-only را رد می‌کند | `assertProductionSecrets` | SOURCE_CONFIRMED |
+| E-008 | requireVerified برای ping، batch، ساخت محدوده، SOS، شروع شبیه‌ساز و falls/detect؛ admin و NODE_ENV=test معاف | `routes/index.js` و `auth.js` | SOURCE_CONFIRMED |
+| E-009 | نقش از پایگاه با کش ۱۵ ثانیه | `backend/src/middleware/auth.js` | SOURCE_CONFIRMED |
+| E-010 | هیسترزیس پیش‌فرض ۲۵ متر و debounce دو | `geofenceEngine.js` و `env.js` | SOURCE_CONFIRMED |
+| E-011 | مدل sisfall-real، k=5، ۱۴۴۳ نقطه، آموزش 2026-10-02 | `model.json` | SOURCE_CONFIRMED |
+| E-012 | قانون predict: هر دو رأی، یا حاشیه SVM بالای ۱، یا توافق KNN حداقل ۰٫۸ | `classifier.js` | SOURCE_CONFIRMED |
+| E-013 | عدد حساسیت 0.9889 در سند ارزیابی مخزن است و اینجا دوباره حساب نشده | `docs/evaluation/results-and-limitations.md` | PARTIAL |
+| E-014 | is_main_supervisor پیش‌فرض false و INSERT بازخرید آن را ست نمی‌کند | مهاجرت 009 و `guardianshipRepository.js` | SOURCE_CONFIRMED |
+| E-015 | تب وب مدیر فقط forAdmin | `web/js/app.js` | SOURCE_CONFIRMED |
+| E-016 | مسیرهای عمومی اپ شامل دسترس‌پذیری است | `mobile/lib/app/router.dart` | SOURCE_CONFIRMED |
+| E-017 | اندپوینت موبایل ارزیابی و admin را ندارد | `api_endpoints.dart` | SOURCE_CONFIRMED |
+| E-018 | Dockerfile پورت 4000 و بدون کپی web | `backend/Dockerfile` | SOURCE_CONFIRMED |
+| E-019 | main با شاخه review جد مشترک ندارد | git merge-base | SOURCE_CONFIRMED |
+| E-020 | npm test: ۲۱۲ پاس، ۶ شکست، خروج ۱ | اجرای همین محیط | TEST_FAILED برای ۶ مورد، TEST_PASSED برای ۲۱۲ مورد |
+| E-021 | Flutter test اجرا نشد | محیط | NOT_VERIFIED |
