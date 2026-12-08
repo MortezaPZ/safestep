@@ -37,8 +37,9 @@
 | POST | `/locations/ping` | auth، verified، rate عمومی |
 | POST | `/locations/batch` | همان، حداکثر ۲۰۰ نقطه |
 | GET | `/locations/status` و `/watching` و `/current` | auth |
-| GET | `/locations/history` و `/history/days` | auth |
-| DELETE | `/locations/history` | auth |
+| GET | `/locations/history` | auth؛ برای دیگری مجوز `emergency`؛ پیش‌فرض ۲۰۰۰ و سقف ۵۰۰۰ نقطه |
+| GET | `/locations/history/days` | auth و `view_location`؛ مجوز `emergency` جداگانه چک نمی‌شود |
+| DELETE | `/locations/history` | auth؛ فقط تاریخچه خود کاربر؛ `from` و `to` اختیاری |
 | PUT | `/locations/sharing` | `{ enabled: boolean }` |
 
 ## محدوده، هشدار، SOS، تنظیمات، دستگاه
