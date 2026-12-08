@@ -53,16 +53,16 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `backend/src/realtime/hub.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
 | safestep | 08afb0a | `backend/src/realtime/socket.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
 | safestep | 08afb0a | `backend/src/repositories/adminRepository.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `backend/src/repositories/alertRepository.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/src/repositories/alertRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
 | safestep | 08afb0a | `backend/src/repositories/deviceRepository.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/src/repositories/fallEventRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
 | safestep | 08afb0a | `backend/src/repositories/guardianshipRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
-| safestep | 08afb0a | `backend/src/repositories/locationRepository.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/src/repositories/locationRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
 | safestep | 08afb0a | `backend/src/repositories/logRepository.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/src/repositories/mappers.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/src/repositories/otpRepository.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/src/repositories/outboxRepository.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `backend/src/repositories/safeZoneRepository.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/src/repositories/safeZoneRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
 | safestep | 08afb0a | `backend/src/repositories/userRepository.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/src/routes/index.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
 | safestep | 08afb0a | `backend/src/server.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
@@ -245,7 +245,7 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `mobile/lib/features/home/README.md` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `mobile/lib/features/home/presentation/guardian_home_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-037 | |
 | safestep | 08afb0a | `mobile/lib/features/home/presentation/primary_home_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-037 | |
-| safestep | 08afb0a | `mobile/lib/features/home/presentation/supervisor_zones_page.dart` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `mobile/lib/features/home/presentation/supervisor_zones_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
 | safestep | 08afb0a | `mobile/lib/features/onboarding/README.md` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `mobile/lib/features/onboarding/presentation/role_select_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
 | safestep | 08afb0a | `mobile/lib/features/pairing/README.md` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
@@ -270,16 +270,16 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `mobile/lib/features/tracking/data/location_queue.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-031 | |
 | safestep | 08afb0a | `mobile/lib/features/tracking/data/location_repository.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-037 | |
 | safestep | 08afb0a | `mobile/lib/features/tracking/data/permission_service.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-031 | |
-| safestep | 08afb0a | `mobile/lib/features/tracking/domain/location_sample.dart` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `mobile/lib/features/tracking/presentation/my_map_page.dart` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `mobile/lib/features/tracking/presentation/tracking_card.dart` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `mobile/lib/features/tracking/domain/location_sample.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
+| safestep | 08afb0a | `mobile/lib/features/tracking/presentation/my_map_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
+| safestep | 08afb0a | `mobile/lib/features/tracking/presentation/tracking_card.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
 | safestep | 08afb0a | `mobile/lib/features/tracking/presentation/tracking_controller.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-031 | |
 | safestep | 08afb0a | `mobile/lib/features/tracking/presentation/zone_overlay.dart` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `mobile/lib/features/watching/README.md` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `mobile/lib/features/watching/data/watching_repository.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
 | safestep | 08afb0a | `mobile/lib/features/watching/domain/watched_person.dart` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `mobile/lib/features/watching/presentation/history_page.dart` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `mobile/lib/features/watching/presentation/live_map_page.dart` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `mobile/lib/features/watching/presentation/history_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
+| safestep | 08afb0a | `mobile/lib/features/watching/presentation/live_map_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
 | safestep | 08afb0a | `mobile/lib/features/watching/presentation/watching_controller.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
 | safestep | 08afb0a | `mobile/lib/l10n/app_en.arb` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `mobile/lib/l10n/app_fa.arb` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
@@ -329,4 +329,4 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `web/vendor/leaflet/leaflet.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
 | safestep | 08afb0a | `web/vendor/socket.io.min.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
 
-جمع وضعیت: {'partial': 200, 'reviewed': 109, 'excluded-with-reason': 13}.
+جمع وضعیت: {'partial': 191, 'reviewed': 118, 'excluded-with-reason': 13}.
