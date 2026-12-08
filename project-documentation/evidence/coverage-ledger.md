@@ -9,7 +9,7 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `.gitignore` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
 | safestep | 08afb0a | `backend/.dockerignore` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `backend/.env.example` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/.env.example` | خوانده‌شده برای ادعای رفتاری | reviewed | E-050 | |
 | safestep | 08afb0a | `backend/.gitignore` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/Dockerfile` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
 | safestep | 08afb0a | `backend/README.md` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
@@ -102,7 +102,7 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `backend/tests/geofence.exit.dwell.test.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/tests/geofence.polygon.test.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/tests/geofence.schedule.test.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `backend/tests/geofence.test.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/tests/geofence.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-050 | |
 | safestep | 08afb0a | `backend/tests/notification.outbox.test.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/tests/otp.integration.test.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/tests/safezones.integration.test.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
@@ -131,7 +131,7 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `mobile/android/app/build.gradle.kts` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
 | safestep | 08afb0a | `mobile/android/app/src/debug/AndroidManifest.xml` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
 | safestep | 08afb0a | `mobile/android/app/src/main/AndroidManifest.xml` | خوانده‌شده برای ادعای رفتاری | reviewed | E-031 | |
-| safestep | 08afb0a | `mobile/android/app/src/main/kotlin/com/example/safestep/MainActivity.kt` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
+| safestep | 08afb0a | `mobile/android/app/src/main/kotlin/com/example/safestep/MainActivity.kt` | خوانده‌شده برای ادعای رفتاری | reviewed | E-050 | |
 | safestep | 08afb0a | `mobile/android/app/src/main/res/drawable-v21/launch_background.xml` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
 | safestep | 08afb0a | `mobile/android/app/src/main/res/drawable/launch_background.xml` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
 | safestep | 08afb0a | `mobile/android/app/src/main/res/mipmap-hdpi/ic_launcher.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
@@ -164,7 +164,7 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `mobile/ios/Runner.xcworkspace/contents.xcworkspacedata` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
 | safestep | 08afb0a | `mobile/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
 | safestep | 08afb0a | `mobile/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
-| safestep | 08afb0a | `mobile/ios/Runner/AppDelegate.swift` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
+| safestep | 08afb0a | `mobile/ios/Runner/AppDelegate.swift` | خوانده‌شده برای ادعای رفتاری | reviewed | E-050 | |
 | safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
 | safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
 | safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png` | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد | partial | manifest | مانیفست پلتفرم یا دارایی؛ منطق خط‌به‌خط خوانده نشد |
@@ -224,7 +224,7 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `mobile/lib/core/widgets/app_text_field.dart` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `mobile/lib/core/widgets/main_nav.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-045 | |
 | safestep | 08afb0a | `mobile/lib/core/widgets/osm_tile_layer.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-042 | |
-| safestep | 08afb0a | `mobile/lib/core/widgets/state_views.dart` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `mobile/lib/core/widgets/state_views.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-050 | |
 | safestep | 08afb0a | `mobile/lib/features/README.md` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `mobile/lib/features/admin/README.md` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `mobile/lib/features/admin/presentation/admin_home_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-041 | |
@@ -329,4 +329,4 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `web/vendor/leaflet/leaflet.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
 | safestep | 08afb0a | `web/vendor/socket.io.min.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
 
-جمع وضعیت: {'partial': 128, 'reviewed': 181, 'excluded-with-reason': 13}.
+جمع وضعیت: {'partial': 123, 'reviewed': 186, 'excluded-with-reason': 13}.

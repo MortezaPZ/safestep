@@ -45,6 +45,8 @@
 | `DEMO_MODE` | true | شبیه‌ساز |
 | `SIMULATOR_TICK_MS` | `1500` | |
 | `SEED_DEFAULT_PASSWORD` | رمز کوتاه توسعه | فقط seed |
+| `CORS_ORIGINS` در `.env.example` | `localhost:4080` و `localhost:5173` | نمونه؛ کد پیش‌فرض فقط `4080` است |
+| `SMS_DRIVER` در نمونه | `console`، و کامنت `kavenegar` و `ghasedak` | پیاده‌سازی در `smsAdapter.js` |
 
 مقدار واقعی راز را اینجا تکرار نمی‌کنیم. در production سه راز JWT و pepper نباید با `dev-only-` بمانند.
 
