@@ -32,3 +32,5 @@ SHA همه ردیف‌ها: `08afb0ac9a2291838fbeae3365a4dae788894b17` روی `m
 | E-026 | SOS با اشتراک خاموش هم هشدار می‌سازد. کهنگی آخرین نقطه ۱۲۰ ثانیه است | `sosService.js` | SOURCE_CONFIRMED |
 | E-027 | `falls/detect` فقط `primary` است و در سقوط مثبت همان‌جا `raiseAlert` می‌کند | `fallService.js` | SOURCE_CONFIRMED |
 | E-028 | watchdog هر ۱۵ ثانیه و نه در `env.isTest` برای `start`؛ انتخاب ردیف با `alert_id IS NULL` | `fallWatchdog.js` و `fallEventRepository.js` | SOURCE_CONFIRMED |
+| E-029 | دعوت ۶ رقمی و ۱۵ دقیقه‌ای است و فقط هش ذخیره می‌شود. ورود پیام یکسان دارد. تازه‌سازی توکن چرخشی است و ناهماهنگی هش همه نشست‌ها را باطل می‌کند. هشدار سقوط به admin فعال هم می‌رود. صف FCM حداکثر ۵ تلاش و تایمر ۲ ثانیه دارد. OTP سه دقیقه و پنج تلاش است. محدوده حداکثر ۲۰ عدد است | `authService.js`، `guardianshipService.js`، `alertService.js`، `notificationOutbox.js`، `otpService.js`، `safeZoneService.js` | SOURCE_CONFIRMED |
+| E-030 | خطای API شیء `error` با `code` و `message` است. ۵۰۰ در production فیلد `debug` ندارد | `backend/src/middleware/error.js` | SOURCE_CONFIRMED |

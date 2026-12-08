@@ -46,7 +46,7 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `backend/src/docs/index.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/src/docs/openapi.yaml` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
 | safestep | 08afb0a | `backend/src/middleware/auth.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
-| safestep | 08afb0a | `backend/src/middleware/error.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/src/middleware/error.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
 | safestep | 08afb0a | `backend/src/middleware/rateLimit.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/src/middleware/requestLog.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/src/middleware/validate.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
@@ -66,30 +66,30 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `backend/src/repositories/userRepository.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/src/routes/index.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
 | safestep | 08afb0a | `backend/src/server.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
-| safestep | 08afb0a | `backend/src/services/adminService.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `backend/src/services/alertService.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `backend/src/services/auditService.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `backend/src/services/authService.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/src/services/adminService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/alertService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/auditService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/authService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
 | safestep | 08afb0a | `backend/src/services/fallDetection/classifier.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
-| safestep | 08afb0a | `backend/src/services/fallDetection/features.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/src/services/fallDetection/features.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
 | safestep | 08afb0a | `backend/src/services/fallDetection/model.json` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
 | safestep | 08afb0a | `backend/src/services/fallService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
 | safestep | 08afb0a | `backend/src/services/fallWatchdog.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
 | safestep | 08afb0a | `backend/src/services/geofenceEngine.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
-| safestep | 08afb0a | `backend/src/services/guardianshipService.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/src/services/guardianshipService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
 | safestep | 08afb0a | `backend/src/services/locationService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
-| safestep | 08afb0a | `backend/src/services/notificationAdapter.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `backend/src/services/notificationOutbox.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `backend/src/services/otpService.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/src/services/notificationAdapter.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/notificationOutbox.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/otpService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
 | safestep | 08afb0a | `backend/src/services/safeZoneService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
-| safestep | 08afb0a | `backend/src/services/simulatorService.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `backend/src/services/smsAdapter.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/src/services/simulatorService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/smsAdapter.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
 | safestep | 08afb0a | `backend/src/services/sosService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
-| safestep | 08afb0a | `backend/src/services/stopDetector.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `backend/src/services/telemetryService.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `backend/src/services/tileProxy.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/src/services/stopDetector.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/telemetryService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/tileProxy.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
 | safestep | 08afb0a | `backend/src/utils/crypto.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
-| safestep | 08afb0a | `backend/src/utils/errors.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/src/utils/errors.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
 | safestep | 08afb0a | `backend/src/utils/geo.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/src/utils/jwt.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/src/utils/logger.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
@@ -329,4 +329,4 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `web/vendor/leaflet/leaflet.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
 | safestep | 08afb0a | `web/vendor/socket.io.min.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
 
-جمع وضعیت: {'partial': 279, 'reviewed': 30, 'excluded-with-reason': 13}.
+جمع وضعیت: {'partial': 263, 'reviewed': 46, 'excluded-with-reason': 13}.
