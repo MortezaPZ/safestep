@@ -1,0 +1,332 @@
+# Coverage ledger
+
+SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
+
+تعداد ردیف: 322. برابر `git ls-files` همین SHA، بدون پوشه مستندات که هنوز track نشده است.
+
+| Repo | SHA | Module/Path | Review scope | Status | Evidence | Exclusion/Gap |
+| --- | --- | --- | --- | --- | --- | --- |
+| safestep | 08afb0a | `.gitignore` | خوانده‌شده برای ادعای رفتاری | reviewed | E-058 | |
+| safestep | 08afb0a | `README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
+| safestep | 08afb0a | `backend/.dockerignore` | خوانده‌شده برای ادعای رفتاری | reviewed | E-057 | |
+| safestep | 08afb0a | `backend/.env.example` | خوانده‌شده برای ادعای رفتاری | reviewed | E-050 | |
+| safestep | 08afb0a | `backend/.gitignore` | خوانده‌شده برای ادعای رفتاری | reviewed | E-058 | |
+| safestep | 08afb0a | `backend/Dockerfile` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
+| safestep | 08afb0a | `backend/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `backend/data/falls/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `backend/data/falls/vectors.json` | خوانده‌شده برای ادعای رفتاری | reviewed | E-057 | |
+| safestep | 08afb0a | `backend/package-lock.json` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
+| safestep | 08afb0a | `backend/package.json` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
+| safestep | 08afb0a | `backend/scripts/evaluation/export-charts.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-049 | |
+| safestep | 08afb0a | `backend/scripts/falls/convert_sisfall.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-044 | |
+| safestep | 08afb0a | `backend/scripts/falls/generate_synthetic.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-044 | |
+| safestep | 08afb0a | `backend/scripts/falls/train.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-044 | |
+| safestep | 08afb0a | `backend/scripts/loadtest-postgres.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-048 | |
+| safestep | 08afb0a | `backend/scripts/loadtest.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-044 | |
+| safestep | 08afb0a | `backend/src/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `backend/src/app.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
+| safestep | 08afb0a | `backend/src/config/constants.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
+| safestep | 08afb0a | `backend/src/config/env.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
+| safestep | 08afb0a | `backend/src/controllers/adminController.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-039 | |
+| safestep | 08afb0a | `backend/src/controllers/authController.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
+| safestep | 08afb0a | `backend/src/controllers/index.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-042 | |
+| safestep | 08afb0a | `backend/src/db/createAdmin.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-039 | |
+| safestep | 08afb0a | `backend/src/db/index.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-039 | |
+| safestep | 08afb0a | `backend/src/db/migrate.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-039 | |
+| safestep | 08afb0a | `backend/src/db/migrations/001_init.sql` | خوانده‌شده برای ادعای رفتاری | reviewed | E-040 | |
+| safestep | 08afb0a | `backend/src/db/migrations/002_phase1_admin_and_telemetry.sql` | خوانده‌شده برای ادعای رفتاری | reviewed | E-040 | |
+| safestep | 08afb0a | `backend/src/db/migrations/003_phase2_geofence_and_notifications.sql` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
+| safestep | 08afb0a | `backend/src/db/migrations/004_phase3_fall_detection.sql` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
+| safestep | 08afb0a | `backend/src/db/migrations/005_phone_otp.sql` | خوانده‌شده برای ادعای رفتاری | reviewed | E-040 | |
+| safestep | 08afb0a | `backend/src/db/migrations/006_identity_documents.sql` | خوانده‌شده برای ادعای رفتاری | reviewed | E-040 | |
+| safestep | 08afb0a | `backend/src/db/migrations/007_position_error_and_sus.sql` | خوانده‌شده برای ادعای رفتاری | reviewed | E-040 | |
+| safestep | 08afb0a | `backend/src/db/migrations/008_verification_gate.sql` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
+| safestep | 08afb0a | `backend/src/db/migrations/009_support_health_supervisor.sql` | خوانده‌شده برای ادعای رفتاری | reviewed | E-040 | |
+| safestep | 08afb0a | `backend/src/db/seed.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-034 | |
+| safestep | 08afb0a | `backend/src/docs/index.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-043 | |
+| safestep | 08afb0a | `backend/src/docs/openapi.yaml` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
+| safestep | 08afb0a | `backend/src/middleware/auth.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
+| safestep | 08afb0a | `backend/src/middleware/error.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/middleware/rateLimit.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
+| safestep | 08afb0a | `backend/src/middleware/requestLog.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-037 | |
+| safestep | 08afb0a | `backend/src/middleware/validate.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
+| safestep | 08afb0a | `backend/src/realtime/hub.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
+| safestep | 08afb0a | `backend/src/realtime/socket.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
+| safestep | 08afb0a | `backend/src/repositories/adminRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-040 | |
+| safestep | 08afb0a | `backend/src/repositories/alertRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
+| safestep | 08afb0a | `backend/src/repositories/deviceRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-039 | |
+| safestep | 08afb0a | `backend/src/repositories/fallEventRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
+| safestep | 08afb0a | `backend/src/repositories/guardianshipRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
+| safestep | 08afb0a | `backend/src/repositories/locationRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
+| safestep | 08afb0a | `backend/src/repositories/logRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-040 | |
+| safestep | 08afb0a | `backend/src/repositories/mappers.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-041 | |
+| safestep | 08afb0a | `backend/src/repositories/otpRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-039 | |
+| safestep | 08afb0a | `backend/src/repositories/outboxRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-039 | |
+| safestep | 08afb0a | `backend/src/repositories/safeZoneRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
+| safestep | 08afb0a | `backend/src/repositories/userRepository.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-039 | |
+| safestep | 08afb0a | `backend/src/routes/index.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
+| safestep | 08afb0a | `backend/src/server.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
+| safestep | 08afb0a | `backend/src/services/adminService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/alertService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/auditService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/authService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/fallDetection/classifier.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
+| safestep | 08afb0a | `backend/src/services/fallDetection/features.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/fallDetection/model.json` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
+| safestep | 08afb0a | `backend/src/services/fallService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
+| safestep | 08afb0a | `backend/src/services/fallWatchdog.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
+| safestep | 08afb0a | `backend/src/services/geofenceEngine.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
+| safestep | 08afb0a | `backend/src/services/guardianshipService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/locationService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
+| safestep | 08afb0a | `backend/src/services/notificationAdapter.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/notificationOutbox.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/otpService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/safeZoneService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
+| safestep | 08afb0a | `backend/src/services/simulatorService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/smsAdapter.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/sosService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
+| safestep | 08afb0a | `backend/src/services/stopDetector.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/telemetryService.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/services/tileProxy.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/utils/crypto.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
+| safestep | 08afb0a | `backend/src/utils/errors.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
+| safestep | 08afb0a | `backend/src/utils/geo.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-037 | |
+| safestep | 08afb0a | `backend/src/utils/jwt.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
+| safestep | 08afb0a | `backend/src/utils/logger.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-042 | |
+| safestep | 08afb0a | `backend/src/utils/phone.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
+| safestep | 08afb0a | `backend/tests/admin.integration.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-056 | |
+| safestep | 08afb0a | `backend/tests/fall.classifier.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-055 | |
+| safestep | 08afb0a | `backend/tests/fall.features.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-054 | |
+| safestep | 08afb0a | `backend/tests/fall.integration.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-055 | |
+| safestep | 08afb0a | `backend/tests/geo.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-054 | |
+| safestep | 08afb0a | `backend/tests/geofence.exit.dwell.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-051 | |
+| safestep | 08afb0a | `backend/tests/geofence.polygon.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-054 | |
+| safestep | 08afb0a | `backend/tests/geofence.schedule.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-051 | |
+| safestep | 08afb0a | `backend/tests/geofence.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-050 | |
+| safestep | 08afb0a | `backend/tests/notification.outbox.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-053 | |
+| safestep | 08afb0a | `backend/tests/otp.integration.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-052 | |
+| safestep | 08afb0a | `backend/tests/safezones.integration.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-053 | |
+| safestep | 08afb0a | `backend/tests/sos.integration.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-052 | |
+| safestep | 08afb0a | `backend/tests/stopDetector.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-051 | |
+| safestep | 08afb0a | `backend/tests/tileProxy.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-054 | |
+| safestep | 08afb0a | `backend/tests/verification.gate.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-052 | |
+| safestep | 08afb0a | `backend/tests/web.smoke.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-054 | |
+| safestep | 08afb0a | `docs/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `docs/deployment-postgres.md` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
+| safestep | 08afb0a | `docs/evaluation/geofence-false-alarms.csv` | خوانده‌شده برای ادعای رفتاری | reviewed | E-049 | |
+| safestep | 08afb0a | `docs/evaluation/load-test-postgres-2026-09-24.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-048 | |
+| safestep | 08afb0a | `docs/evaluation/position-error.csv` | خوانده‌شده برای ادعای رفتاری | reviewed | E-049 | |
+| safestep | 08afb0a | `docs/evaluation/results-and-limitations.md` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
+| safestep | 08afb0a | `docs/evaluation/roc-sisfall-loo.csv` | خوانده‌شده برای ادعای رفتاری | reviewed | E-049 | |
+| safestep | 08afb0a | `docs/evaluation/roc-threshold.csv` | خوانده‌شده برای ادعای رفتاری | reviewed | E-049 | |
+| safestep | 08afb0a | `docs/ios-build.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-047 | |
+| safestep | 08afb0a | `docs/mobile-client.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-047 | |
+| safestep | 08afb0a | `docs/phase3/03-real-training-report.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-047 | |
+| safestep | 08afb0a | `docs/phase3/04-sisfall-training-report.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-047 | |
+| safestep | 08afb0a | `mobile/.gitignore` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/.metadata` | خوانده‌شده برای ادعای رفتاری | reviewed | E-058 | |
+| safestep | 08afb0a | `mobile/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/analysis_options.yaml` | خوانده‌شده برای ادعای رفتاری | reviewed | E-057 | |
+| safestep | 08afb0a | `mobile/android/.gitignore` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/android/app/build.gradle.kts` | خوانده‌شده برای ادعای رفتاری | reviewed | E-051 | |
+| safestep | 08afb0a | `mobile/android/app/src/debug/AndroidManifest.xml` | خوانده‌شده برای ادعای رفتاری | reviewed | E-057 | |
+| safestep | 08afb0a | `mobile/android/app/src/main/AndroidManifest.xml` | خوانده‌شده برای ادعای رفتاری | reviewed | E-031 | |
+| safestep | 08afb0a | `mobile/android/app/src/main/kotlin/com/example/safestep/MainActivity.kt` | خوانده‌شده برای ادعای رفتاری | reviewed | E-050 | |
+| safestep | 08afb0a | `mobile/android/app/src/main/res/drawable-v21/launch_background.xml` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
+| safestep | 08afb0a | `mobile/android/app/src/main/res/drawable/launch_background.xml` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
+| safestep | 08afb0a | `mobile/android/app/src/main/res/mipmap-hdpi/ic_launcher.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/android/app/src/main/res/mipmap-mdpi/ic_launcher.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/android/app/src/main/res/values-night/styles.xml` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
+| safestep | 08afb0a | `mobile/android/app/src/main/res/values/styles.xml` | خوانده‌شده برای ادعای رفتاری | reviewed | E-057 | |
+| safestep | 08afb0a | `mobile/android/app/src/profile/AndroidManifest.xml` | خوانده‌شده برای ادعای رفتاری | reviewed | E-057 | |
+| safestep | 08afb0a | `mobile/android/build.gradle.kts` | خوانده‌شده برای ادعای رفتاری | reviewed | E-057 | |
+| safestep | 08afb0a | `mobile/android/gradle.properties` | خوانده‌شده برای ادعای رفتاری | reviewed | E-057 | |
+| safestep | 08afb0a | `mobile/android/gradle/wrapper/gradle-wrapper.properties` | خوانده‌شده برای ادعای رفتاری | reviewed | E-057 | |
+| safestep | 08afb0a | `mobile/android/settings.gradle.kts` | خوانده‌شده برای ادعای رفتاری | reviewed | E-057 | |
+| safestep | 08afb0a | `mobile/assets/fonts/Vazirmatn-Bold.ttf` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/assets/fonts/Vazirmatn-Medium.ttf` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/assets/fonts/Vazirmatn-Regular.ttf` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/assets/fonts/Vazirmatn-SemiBold.ttf` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/assets/images/.gitkeep` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/assets/images/logo-hamghadam.jpg` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/.gitignore` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/ios/Flutter/AppFrameworkInfo.plist` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
+| safestep | 08afb0a | `mobile/ios/Flutter/Debug.xcconfig` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
+| safestep | 08afb0a | `mobile/ios/Flutter/Release.xcconfig` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
+| safestep | 08afb0a | `mobile/ios/Runner.xcodeproj/project.pbxproj` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
+| safestep | 08afb0a | `mobile/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata` | خوانده‌شده برای ادعای رفتاری | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist` | خوانده‌شده برای ادعای رفتاری | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings` | خوانده‌شده برای ادعای رفتاری | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/ios/Runner.xcworkspace/contents.xcworkspacedata` | خوانده‌شده برای ادعای رفتاری | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist` | خوانده‌شده برای ادعای رفتاری | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings` | خوانده‌شده برای ادعای رفتاری | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/AppDelegate.swift` | خوانده‌شده برای ادعای رفتاری | reviewed | E-050 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json` | خوانده‌شده برای ادعای رفتاری | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json` | خوانده‌شده برای ادعای رفتاری | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Base.lproj/LaunchScreen.storyboard` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Base.lproj/Main.storyboard` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Info.plist` | خوانده‌شده برای ادعای رفتاری | reviewed | E-031 | |
+| safestep | 08afb0a | `mobile/ios/Runner/Runner-Bridging-Header.h` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
+| safestep | 08afb0a | `mobile/ios/Runner/SceneDelegate.swift` | خوانده‌شده برای ادعای رفتاری | reviewed | E-057 | |
+| safestep | 08afb0a | `mobile/ios/RunnerTests/RunnerTests.swift` | خوانده‌شده برای ادعای رفتاری | reviewed | E-059 | |
+| safestep | 08afb0a | `mobile/lib/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/lib/app/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/lib/app/app.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/lib/app/router.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
+| safestep | 08afb0a | `mobile/lib/core/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/lib/core/accessibility/a11y.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-047 | |
+| safestep | 08afb0a | `mobile/lib/core/accessibility/accessibility_settings.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-041 | |
+| safestep | 08afb0a | `mobile/lib/core/constants/app_config.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-031 | |
+| safestep | 08afb0a | `mobile/lib/core/device/device_registrar.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/lib/core/network/api_client.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/lib/core/network/api_endpoints.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
+| safestep | 08afb0a | `mobile/lib/core/network/error_mapper.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-037 | |
+| safestep | 08afb0a | `mobile/lib/core/network/server_origin.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/lib/core/network/socket_client.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/lib/core/push/push_service.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/lib/core/storage/token_store.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/lib/core/theme/app_colors.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-057 | |
+| safestep | 08afb0a | `mobile/lib/core/theme/app_motion.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-048 | |
+| safestep | 08afb0a | `mobile/lib/core/theme/app_spacing.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-047 | |
+| safestep | 08afb0a | `mobile/lib/core/theme/app_theme.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-047 | |
+| safestep | 08afb0a | `mobile/lib/core/theme/app_typography.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-058 | |
+| safestep | 08afb0a | `mobile/lib/core/utils/app_exception.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-046 | |
+| safestep | 08afb0a | `mobile/lib/core/utils/fa.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-042 | |
+| safestep | 08afb0a | `mobile/lib/core/utils/jalali_format.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-046 | |
+| safestep | 08afb0a | `mobile/lib/core/widgets/animated_entrance.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-055 | |
+| safestep | 08afb0a | `mobile/lib/core/widgets/app_button.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-049 | |
+| safestep | 08afb0a | `mobile/lib/core/widgets/app_card.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-055 | |
+| safestep | 08afb0a | `mobile/lib/core/widgets/app_scaffold.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-055 | |
+| safestep | 08afb0a | `mobile/lib/core/widgets/app_snackbar.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-055 | |
+| safestep | 08afb0a | `mobile/lib/core/widgets/app_text_field.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-055 | |
+| safestep | 08afb0a | `mobile/lib/core/widgets/main_nav.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-045 | |
+| safestep | 08afb0a | `mobile/lib/core/widgets/osm_tile_layer.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-042 | |
+| safestep | 08afb0a | `mobile/lib/core/widgets/state_views.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-050 | |
+| safestep | 08afb0a | `mobile/lib/features/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/lib/features/admin/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/lib/features/admin/presentation/admin_home_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-041 | |
+| safestep | 08afb0a | `mobile/lib/features/alerts/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/lib/features/alerts/data/alerts_repository.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-037 | |
+| safestep | 08afb0a | `mobile/lib/features/alerts/presentation/alerts_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-041 | |
+| safestep | 08afb0a | `mobile/lib/features/auth/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/lib/features/auth/data/auth_repository.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/lib/features/auth/domain/auth_models.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-045 | |
+| safestep | 08afb0a | `mobile/lib/features/auth/presentation/auth_controller.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/lib/features/auth/presentation/login_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-037 | |
+| safestep | 08afb0a | `mobile/lib/features/auth/presentation/register_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-041 | |
+| safestep | 08afb0a | `mobile/lib/features/fall/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/lib/features/fall/data/fall_detector_service.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-031 | |
+| safestep | 08afb0a | `mobile/lib/features/fall/data/fall_repository.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/lib/features/fall/domain/fall_features.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-031 | |
+| safestep | 08afb0a | `mobile/lib/features/fall/presentation/fall_check_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-037 | |
+| safestep | 08afb0a | `mobile/lib/features/home/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/lib/features/home/presentation/guardian_home_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-037 | |
+| safestep | 08afb0a | `mobile/lib/features/home/presentation/primary_home_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-037 | |
+| safestep | 08afb0a | `mobile/lib/features/home/presentation/supervisor_zones_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
+| safestep | 08afb0a | `mobile/lib/features/onboarding/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/lib/features/onboarding/presentation/role_select_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/lib/features/pairing/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/lib/features/pairing/data/pairing_repository.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/lib/features/pairing/domain/pairing_models.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/lib/features/pairing/presentation/guardians_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-045 | |
+| safestep | 08afb0a | `mobile/lib/features/pairing/presentation/invite_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-045 | |
+| safestep | 08afb0a | `mobile/lib/features/pairing/presentation/pairing_controller.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/lib/features/pairing/presentation/redeem_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-045 | |
+| safestep | 08afb0a | `mobile/lib/features/realtime/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/lib/features/realtime/realtime_controller.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/lib/features/settings/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/lib/features/settings/presentation/accessibility_settings_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-041 | |
+| safestep | 08afb0a | `mobile/lib/features/settings/presentation/settings_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/lib/features/sos/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/lib/features/sos/data/sos_repository.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-037 | |
+| safestep | 08afb0a | `mobile/lib/features/sos/presentation/sos_button.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-031 | |
+| safestep | 08afb0a | `mobile/lib/features/sos/presentation/sos_controller.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-031 | |
+| safestep | 08afb0a | `mobile/lib/features/splash/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/lib/features/splash/presentation/splash_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/lib/features/tracking/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/lib/features/tracking/data/location_queue.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-031 | |
+| safestep | 08afb0a | `mobile/lib/features/tracking/data/location_repository.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-037 | |
+| safestep | 08afb0a | `mobile/lib/features/tracking/data/permission_service.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-031 | |
+| safestep | 08afb0a | `mobile/lib/features/tracking/domain/location_sample.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
+| safestep | 08afb0a | `mobile/lib/features/tracking/presentation/my_map_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
+| safestep | 08afb0a | `mobile/lib/features/tracking/presentation/tracking_card.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
+| safestep | 08afb0a | `mobile/lib/features/tracking/presentation/tracking_controller.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-031 | |
+| safestep | 08afb0a | `mobile/lib/features/tracking/presentation/zone_overlay.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-041 | |
+| safestep | 08afb0a | `mobile/lib/features/watching/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `mobile/lib/features/watching/data/watching_repository.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/lib/features/watching/domain/watched_person.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-041 | |
+| safestep | 08afb0a | `mobile/lib/features/watching/presentation/history_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
+| safestep | 08afb0a | `mobile/lib/features/watching/presentation/live_map_page.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-038 | |
+| safestep | 08afb0a | `mobile/lib/features/watching/presentation/watching_controller.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/lib/l10n/app_en.arb` | خوانده‌شده برای ادعای رفتاری | reviewed | E-052 | |
+| safestep | 08afb0a | `mobile/lib/l10n/app_fa.arb` | خوانده‌شده برای ادعای رفتاری | reviewed | E-052 | |
+| safestep | 08afb0a | `mobile/lib/l10n/app_localizations.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-058 | |
+| safestep | 08afb0a | `mobile/lib/l10n/app_localizations_en.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-058 | |
+| safestep | 08afb0a | `mobile/lib/l10n/app_localizations_fa.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-058 | |
+| safestep | 08afb0a | `mobile/lib/main.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-036 | |
+| safestep | 08afb0a | `mobile/pubspec.lock` | خوانده‌شده برای ادعای رفتاری | reviewed | E-061 | |
+| safestep | 08afb0a | `mobile/pubspec.yaml` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
+| safestep | 08afb0a | `mobile/test/widget_test.dart` | خوانده‌شده برای ادعای رفتاری | reviewed | E-048 | |
+| safestep | 08afb0a | `web/README.md` | خوانده‌شده برای ادعای رفتاری | reviewed | E-060 | |
+| safestep | 08afb0a | `web/assets/logo-hamghadam.jpg` | دارایی دودویی شناسایی شد؛ منطق برنامه نیست | reviewed | E-061 | |
+| safestep | 08afb0a | `web/css/app.css` | خوانده‌شده برای ادعای رفتاری | reviewed | E-058 | |
+| safestep | 08afb0a | `web/css/tokens.css` | خوانده‌شده برای ادعای رفتاری | reviewed | E-057 | |
+| safestep | 08afb0a | `web/index.html` | خوانده‌شده برای ادعای رفتاری | reviewed | E-046 | |
+| safestep | 08afb0a | `web/js/api.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-034 | |
+| safestep | 08afb0a | `web/js/app.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
+| safestep | 08afb0a | `web/js/boot.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
+| safestep | 08afb0a | `web/js/format.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-046 | |
+| safestep | 08afb0a | `web/js/i18n.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-046 | |
+| safestep | 08afb0a | `web/js/i18n/en.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-049 | |
+| safestep | 08afb0a | `web/js/i18n/fa.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-049 | |
+| safestep | 08afb0a | `web/js/map.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
+| safestep | 08afb0a | `web/js/realtime.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
+| safestep | 08afb0a | `web/js/ui.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-046 | |
+| safestep | 08afb0a | `web/js/views/admin.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-037 | |
+| safestep | 08afb0a | `web/js/views/alerts.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
+| safestep | 08afb0a | `web/js/views/auth.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
+| safestep | 08afb0a | `web/js/views/care-panel.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
+| safestep | 08afb0a | `web/js/views/dashboard.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
+| safestep | 08afb0a | `web/js/views/demo.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
+| safestep | 08afb0a | `web/js/views/family.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
+| safestep | 08afb0a | `web/js/views/guardian.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
+| safestep | 08afb0a | `web/js/views/history.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
+| safestep | 08afb0a | `web/js/views/settings.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-035 | |
+| safestep | 08afb0a | `web/js/views/zones.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-034 | |
+| safestep | 08afb0a | `web/vendor/fonts/Vazirmatn-Bold.woff2` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
+| safestep | 08afb0a | `web/vendor/fonts/Vazirmatn-Medium.woff2` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
+| safestep | 08afb0a | `web/vendor/fonts/Vazirmatn-Regular.woff2` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
+| safestep | 08afb0a | `web/vendor/fonts/Vazirmatn-SemiBold.woff2` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
+| safestep | 08afb0a | `web/vendor/leaflet/images/layers-2x.png` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
+| safestep | 08afb0a | `web/vendor/leaflet/images/layers.png` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
+| safestep | 08afb0a | `web/vendor/leaflet/images/marker-icon-2x.png` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
+| safestep | 08afb0a | `web/vendor/leaflet/images/marker-icon.png` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
+| safestep | 08afb0a | `web/vendor/leaflet/images/marker-shadow.png` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
+| safestep | 08afb0a | `web/vendor/leaflet/leaflet.css` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
+| safestep | 08afb0a | `web/vendor/leaflet/leaflet.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
+| safestep | 08afb0a | `web/vendor/socket.io.min.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
+
+جمع وضعیت: {'reviewed': 309, 'excluded-with-reason': 13}.
