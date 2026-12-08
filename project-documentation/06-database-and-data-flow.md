@@ -13,7 +13,7 @@
 | `007_position_error_and_sus.sql` | `location_references`، `sus_responses` |
 | `009_support_health_supervisor.sql` | `support_messages` و ستون `is_main_supervisor` روی سرپرستی |
 
-شماره `003` و `004` و `008` جدول `CREATE TABLE` تازه در جست‌وجوی همین الگو نداشتند. آن فایل‌ها در درخت هستند و ممکن است ستون یا ایندکس اضافه کنند. این سند ادعای خالی بودن آن‌ها را نمی‌کند؛ فقط جدول تازه را از الگوی `CREATE TABLE` فهرست کرده است.
+`003_phase2_geofence_and_notifications.sql` ستون‌های شکل، چندضلعی، زمان‌بندی، هشدار ورود و خروج و ماندگاری را به `safe_zones` اضافه می‌کند. `004_phase3_fall_detection.sql` حاشیه SVM، توافق KNN، بازخورد و `client_event_id` یکتا را به `fall_events` اضافه می‌کند و شمارش معکوس سقوط را روی تنظیمات می‌گذارد. `008_verification_gate.sql` وضعیت تأیید کاربر را اضافه می‌کند. این سه فایل جدول تازه با `CREATE TABLE` ندارند.
 
 ## رابطه اصلی
 

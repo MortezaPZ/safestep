@@ -25,3 +25,10 @@ SHA همه ردیف‌ها: `08afb0ac9a2291838fbeae3365a4dae788894b17` روی `m
 | E-019 | main با شاخه review جد مشترک ندارد | git merge-base | SOURCE_CONFIRMED |
 | E-020 | npm test: ۲۱۲ پاس، ۶ شکست، خروج ۱ | اجرای همین محیط | TEST_FAILED برای ۶ مورد، TEST_PASSED برای ۲۱۲ مورد |
 | E-021 | Flutter test اجرا نشد | محیط | NOT_VERIFIED |
+| E-022 | OpenAPI مسیر `/locations/history/delete` دارد و کد `DELETE /locations/history` دارد. ۱۷ مسیر کد در OpenAPI نیست | مقایسه مسیرها | SOURCE_CONFIRMED |
+| E-023 | سوکت توکن را از `handshake.auth` می‌گیرد و نقش را از claim توکن می‌گذارد. `subscribe` مجوز را چک نمی‌کند | `backend/src/realtime/socket.js` | SOURCE_CONFIRMED |
+| E-024 | پخش زنده با اشتراک خاموش بیننده ندارد. خواندن جاری برای ناظر اصلی استثنا دارد | `locationService.js` | SOURCE_CONFIRMED |
+| E-025 | تاریخچه غیر از خود شخص مجوز `emergency` می‌خواهد | `getHistory` | SOURCE_CONFIRMED |
+| E-026 | SOS با اشتراک خاموش هم هشدار می‌سازد. کهنگی آخرین نقطه ۱۲۰ ثانیه است | `sosService.js` | SOURCE_CONFIRMED |
+| E-027 | `falls/detect` فقط `primary` است و در سقوط مثبت همان‌جا `raiseAlert` می‌کند | `fallService.js` | SOURCE_CONFIRMED |
+| E-028 | watchdog هر ۱۵ ثانیه و نه در `env.isTest` برای `start`؛ انتخاب ردیف با `alert_id IS NULL` | `fallWatchdog.js` و `fallEventRepository.js` | SOURCE_CONFIRMED |

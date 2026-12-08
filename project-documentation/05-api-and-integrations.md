@@ -1,6 +1,8 @@
 # API و یکپارچه‌سازی
 
-قرارداد HTTP این نسخه پیشوند `/api/v1` دارد. بدنه JSON است. سقف بدنه `8mb` است. مسیرهای زیر از `backend/src/routes/index.js` همین SHA استخراج شده‌اند. OpenAPI در `backend/src/docs/openapi.yaml` سرو می‌شود و اگر با این فهرست فرق داشت، ثبت route ملاک اجراست. این بررسی تفاوت خط‌به‌خط OpenAPI را تمام نکرده است؛ وضعیت آن بخش `PARTIAL` است.
+قرارداد HTTP این نسخه پیشوند `/api/v1` دارد. بدنه JSON است. سقف بدنه `8mb` است. مسیرهای زیر از `backend/src/routes/index.js` همین SHA استخراج شده‌اند. ثبت route ملاک اجراست.
+
+مقایسه با `backend/src/docs/openapi.yaml` روی همین SHA: ۷۴ مسیر در کد و ۵۸ مسیر در OpenAPI. فقط در OpenAPI و نه در کد: `/locations/history/delete`. حذف تاریخچه در کد `DELETE /locations/history` است. فقط در کد و نه در OpenAPI: `/admin/alerts`، `/admin/documents` و approve/reject، `/admin/falls`، `/admin/families`، `/admin/support` و reply، `/documents`، `/documents/mine`، `/evaluation/reference`، `/evaluation/summary`، `/evaluation/sus`، `/safe-zones/preview`، `/simulator/status`، `/sos/config`، `/support/messages`.
 
 احراز هویت، مگر جایی که «عمومی» نوشته شده: `Authorization: Bearer`.
 
@@ -85,7 +87,11 @@
 
 ## Socket.IO
 
-رویدادهای نام‌گذاری‌شده در `WS_EVENTS`: `location:update`، `alert:new`، `alert:read`، `sharing:changed`، `zone:state`، `presence`، `simulator:status`، `device:state`، `fall:detected`، `fall:resolved`. اتصال در `backend/src/realtime/socket.js` است و کلاینت در `subscribe` اتاق می‌گیرد. این بررسی هر payload را فیلد‌به‌فیلد با سه کلاینت تطبیق نداده است. وضعیت جزئیات payload: `PARTIAL`.
+رویدادهای نام‌گذاری‌شده در `WS_EVENTS`: `location:update`، `alert:new`، `alert:read`، `sharing:changed`، `zone:state`، `presence`، `simulator:status`، `device:state`، `fall:detected`، `fall:resolved`.
+
+`attachSocket` توکن را از `handshake.auth.token` می‌خواند، نه از query. نقش روی سوکت از claim توکن است، نه از خواندن تازه پایگاه که HTTP انجام می‌دهد. هر اتصال به اتاق `user:<id>` می‌پیوندد. رویداد `subscribe` فقط `{ ok, subjectId }` برمی‌گرداند و عضویت اتاق را عوض نمی‌کند. ارسال در `hub` به اتاق همان شناسه‌هاست، نه broadcast سراسری.
+
+`ingestPing` اگر اشتراک روشن باشد بینندگان دارای `view_location` را به `location:update` اضافه می‌کند و خود کاربر را همیشه در گیرندگان می‌گذارد. اگر اشتراک خاموش باشد فهرست بینندگان خالی است. استثنای ناظر اصلی برای دیدن موقعیت مخفی در `getCurrentLocation` و تاریخچه است، نه در همین پخش زنده.
 
 ## کلاینت موبایل
 
