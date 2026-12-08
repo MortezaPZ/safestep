@@ -32,5 +32,6 @@
 28. خواندن تست admin. ورود حساب معلق ۴۰۳ است و کامنت «می‌تواند وارد شود» با `authService` یکی نیست. ledger به ۲۱۰ reviewed و ۹۹ partial رسید.
 29. خواندن Dockerfile در برابر import دسته‌بند، `vectors.json`، Gradle و رنگ‌ها. ledger به ۲۲۳ reviewed و ۸۶ partial رسید. تصویر Docker ساخته نشد.
 30. خواندن stylesheet وب، تایپوگرافی و ترجمه تولیدشده. ledger به ۲۳۱ reviewed و ۷۸ partial رسید.
+31. خواندن شناسه iOS، صفحه شروع و تست خالی Runner. ledger به ۲۴۲ reviewed و ۶۷ partial رسید.
 
 PDF با فونت Vazir، اگر در همین پوشه باشد، بعد از این متن ساخته شده است.
