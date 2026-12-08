@@ -103,9 +103,9 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `backend/tests/geofence.polygon.test.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
 | safestep | 08afb0a | `backend/tests/geofence.schedule.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-051 | |
 | safestep | 08afb0a | `backend/tests/geofence.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-050 | |
-| safestep | 08afb0a | `backend/tests/notification.outbox.test.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/tests/notification.outbox.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-053 | |
 | safestep | 08afb0a | `backend/tests/otp.integration.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-052 | |
-| safestep | 08afb0a | `backend/tests/safezones.integration.test.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/tests/safezones.integration.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-053 | |
 | safestep | 08afb0a | `backend/tests/sos.integration.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-052 | |
 | safestep | 08afb0a | `backend/tests/stopDetector.test.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-051 | |
 | safestep | 08afb0a | `backend/tests/tileProxy.test.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
@@ -329,4 +329,4 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `web/vendor/leaflet/leaflet.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
 | safestep | 08afb0a | `web/vendor/socket.io.min.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
 
-جمع وضعیت: {'partial': 114, 'reviewed': 195, 'excluded-with-reason': 13}.
+جمع وضعیت: {'partial': 112, 'reviewed': 197, 'excluded-with-reason': 13}.
