@@ -43,7 +43,7 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `backend/src/db/migrations/008_verification_gate.sql` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
 | safestep | 08afb0a | `backend/src/db/migrations/009_support_health_supervisor.sql` | خوانده‌شده برای ادعای رفتاری | reviewed | E-040 | |
 | safestep | 08afb0a | `backend/src/db/seed.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-034 | |
-| safestep | 08afb0a | `backend/src/docs/index.js` | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده | partial | manifest | در درخت نسخه هدف؛ همه خط‌ها در نثر نیامده |
+| safestep | 08afb0a | `backend/src/docs/index.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-043 | |
 | safestep | 08afb0a | `backend/src/docs/openapi.yaml` | خوانده‌شده برای ادعای رفتاری | reviewed | E-022 | |
 | safestep | 08afb0a | `backend/src/middleware/auth.js` | خوانده‌شده برای ادعای رفتاری | reviewed | manifest |  |
 | safestep | 08afb0a | `backend/src/middleware/error.js` | خوانده‌شده برای ادعای رفتاری | reviewed | E-029 | |
@@ -329,4 +329,4 @@ SHA: `08afb0ac9a2291838fbeae3365a4dae788894b17`.
 | safestep | 08afb0a | `web/vendor/leaflet/leaflet.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
 | safestep | 08afb0a | `web/vendor/socket.io.min.js` | کتابخانه شخص ثالث یا lockfile | excluded-with-reason | manifest | کتابخانه شخص ثالث یا lockfile |
 
-جمع وضعیت: {'partial': 163, 'reviewed': 146, 'excluded-with-reason': 13}.
+جمع وضعیت: {'partial': 162, 'reviewed': 147, 'excluded-with-reason': 13}.

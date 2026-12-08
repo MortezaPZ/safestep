@@ -87,7 +87,8 @@
 | --- | --- | --- |
 | GET | `/health` | سلامت پایگاه، اعلان، SMS، telemetry، تعداد کاربر Socket |
 | GET | `/tiles/:z/:x/:y.png` | پروکسی کاشی، کش یک روز |
-| GET | `/api/docs` | Swagger، قبل از helmet سوار شده |
+| GET | `/api/docs` | Swagger UI محلی، قبل از helmet. اگر YAML نخواند `503` با کد `DOCS_UNAVAILABLE` |
+| GET | `/api/docs/openapi.yaml` و `/openapi.json` | همان مشخصات، عمومی |
 | GET | هر مسیر بدون پسوند به‌جز `api` | `index.html` وب |
 
 ## Socket.IO
