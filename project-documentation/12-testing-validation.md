@@ -4,7 +4,7 @@
 
 `backend/package.json` اسکریپت `test` را به Vitest 5 با یک worker و بدون file parallelism وصل کرده است. ۱۷ فایل تست در `backend/tests/` هستند. موبایل یک فایل tracked دارد: `mobile/test/widget_test.dart`. آن تست Flutter در این محیط اجرا نشد، چون SDK فلاتر اینجا بررسی نشده است.
 
-CI داخل `.github` در فهرست `git ls-files` این SHA دیده نشد.
+فایل workflow برای CI در درخت این SHA نیست.
 
 ## اجرای این بررسی
 

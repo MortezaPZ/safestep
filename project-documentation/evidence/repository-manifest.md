@@ -6,7 +6,6 @@
 
 | فیلد | مقدار |
 | --- | --- |
-| مخزن | `https://github.com/MortezaPZ/safestep` |
 | شاخه پیش‌فرض و شاخه هدف | `main` |
 | SHA | `08afb0ac9a2291838fbeae3365a4dae788894b17` |
 | پیام | `docs: add mobile feature and backend module guides` |
